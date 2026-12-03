@@ -1,0 +1,9 @@
+models/
+*.gguf
+*.safetensors
+engine/build/
+*.exe
+*.lib
+*.obj
+*.pdb
+*.dll
